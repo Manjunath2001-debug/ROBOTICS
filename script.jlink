@@ -1,0 +1,5 @@
+ExitOnError 1
+r
+h
+loadfile C:\Users\rprro\OneDrive\Desktop\MCU_Xpresso-Workspace\mcimx93evk_tpm_input_capture_cm33_Object_Avoidance_app\armgcc\debug\tpm_input_capture.hex
+qc
